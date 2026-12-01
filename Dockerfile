@@ -1,4 +1,4 @@
-FROM debian:13.7
+FROM debian:13.8
 
 # pipefail を指定可能にする
 SHELL ["/bin/bash", "-o", "pipefail", "-c"]
